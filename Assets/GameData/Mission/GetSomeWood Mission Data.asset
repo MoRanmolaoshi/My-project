@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 391d78ec979648f41a286e4f830f4b7c, type: 3}
+  m_Name: GetSomeWood Mission Data
+  m_EditorClassIdentifier: 
+  missionDetails:
+    missionName: "\u53BB\u83B7\u5F97\u6728\u5934\u5427"
+    missionInformation: "\u9547\u957F\u9700\u8981\u4E00\u4E9B\u6A61\u6728\u539F\u6728\uFF0C\u8BA9\u6211\u53BB\u5E2E\u5E2E\u4ED6\u5427"
+    missionType: 0
+    missionState: 2
+    GoldReward: 200
+    GetItemID: 0
+    GetItemAmount: 0
+    missionRequirements:
+      rid: 3068237829779750915
+  references:
+    version: 2
+    RefIds:
+    - rid: 3068237829779750915
+      type: {class: CollectMissionRequirement, ns: , asm: Assembly-CSharp}
+      data:
+        currentAmount: 0
+        requiredItemID: 1028
+        requiredAmount: 20

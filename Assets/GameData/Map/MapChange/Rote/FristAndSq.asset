@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 897b92b588244104b91cb90abb60a573, type: 3}
+  m_Name: FristAndSq
+  m_EditorClassIdentifier: 
+  sceneRouteList:
+  - startScene: Frist Scene
+    endScene: Square Scene
+    npcScenePaths:
+    - sceneName: Square Scene
+      startGridPos: {x: 17, y: 0}
+      endGridPos: {x: 99999, y: 99999}
+    - sceneName: Frist Scene
+      startGridPos: {x: 9999999, y: 9999999}
+      endGridPos: {x: -2, y: 18}
+  - startScene: Square Scene
+    endScene: First Scene
+    npcScenePaths:
+    - sceneName: Frist Scene
+      startGridPos: {x: -2, y: 18}
+      endGridPos: {x: 999999, y: 99999}
+    - sceneName: Square Scene
+      startGridPos: {x: 999999, y: 999999}
+      endGridPos: {x: 17, y: 0}

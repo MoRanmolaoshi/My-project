@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d8e38fc36813344bba4faca30509fad, type: 3}
+  m_Name: Blue Print Data_SO
+  m_EditorClassIdentifier: 
+  bluePrintsData:
+  - bluePrintID: 1040
+    materials:
+    - itemID: 1028
+      itemAmount: 20
+    - itemID: 1031
+      itemAmount: 10
+    - itemID: 0
+      itemAmount: 0
+    prefab: {fileID: 6179363158992542946, guid: 8ac0017edf46d184fafdb68f856ada8b, type: 3}
+  - bluePrintID: 1041
+    materials:
+    - itemID: 1028
+      itemAmount: 20
+    - itemID: 0
+      itemAmount: 0
+    - itemID: 0
+      itemAmount: 0
+    prefab: {fileID: 401733462732849562, guid: 12b03d72cbca5314dad7e62b4321abfa, type: 3}

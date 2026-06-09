@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Slime Animator Override Controller
+  m_Controller: {fileID: 9100000, guid: eddaa2cfe0cc1b34893511072bbe4631, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: aa71f047aaf7e76468ed70dc751ac568, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: aa71f047aaf7e76468ed70dc751ac568, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d2e87089cc9ae4443b0aa7ee877d5191, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d2e87089cc9ae4443b0aa7ee877d5191, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8de7abcf9cf5bf04fbdd89a888863032, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8de7abcf9cf5bf04fbdd89a888863032, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 38ba0277061ce9b4399a04676e123b28, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 38ba0277061ce9b4399a04676e123b28, type: 2}

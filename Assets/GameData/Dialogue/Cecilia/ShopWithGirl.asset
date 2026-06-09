@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6b0aca8d14b71549a4fa6776323b351, type: 3}
+  m_Name: ShopWithGirl
+  m_EditorClassIdentifier: 
+  dialogueDatas:
+  - missionData: {fileID: 0}
+    headImage: {fileID: 0}
+    charecterName: "\u585E\u897F\u8389\u4E9A"
+    dialogueInformation: "\u65E9\u4E0A\u597D\uFF0C\u8981\u6765\u770B\u770B\u6709\u4EC0\u4E48\u60F3\u8981\u7684\u4E1C\u897F\u5417"
+    onLeft: 1
+    hasToPause: 0
+    isDone: 1
+    requiredMission: {fileID: 0}
+    requiredMissionState: 0
+    onlyOnce: 0
+    hasPlayed: 0
+    closeSOAfterPlayed: 0
+  canShop: 0
+  isOver: 0
+  onlyOnce: 0

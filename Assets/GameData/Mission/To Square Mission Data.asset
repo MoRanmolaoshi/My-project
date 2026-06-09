@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 391d78ec979648f41a286e4f830f4b7c, type: 3}
+  m_Name: To Square Mission Data
+  m_EditorClassIdentifier: 
+  missionDetails:
+    missionName: "\u53BB\u96C6\u5E02\u770B\u770B\u5427"
+    missionInformation: "\u585E\u897F\u8389\u4E9A\u8BF4\u5979\u5728\u96C6\u5E02\u6709\u4E00\u4E2A\u5C0F\u644A\u4F4D\uFF0C\u6709\u7A7A\u53BB\u770B\u770B\u5427"
+    missionType: 2
+    missionState: 2
+    GoldReward: 0
+    GetItemID: 0
+    GetItemAmount: 0
+    missionRequirements:
+      rid: 3068237806832451588
+  references:
+    version: 2
+    RefIds:
+    - rid: 3068237806832451588
+      type: {class: ExploreMissionRequirement, ns: , asm: Assembly-CSharp}
+      data:
+        currentAmount: 0
+        requiredSceneName: Square Scene

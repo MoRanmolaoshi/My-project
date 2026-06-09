@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92c12046d8e0efa4bb5990149e0677f0, type: 3}
+  m_Name: Audio Data SO
+  m_EditorClassIdentifier: 
+  audioDetailsList:
+  - audioName: 1
+    weather: 0
+    audioClip: {fileID: 8300000, guid: b2a57ff517d6a2147b13d4a79f524589, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.5
+    soundPitchMax: 1
+  - audioName: 2
+    weather: 0
+    audioClip: {fileID: 8300000, guid: b2a57ff517d6a2147b13d4a79f524589, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.5
+  - audioName: 3
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 9451cf648231e41448323c4c56ec14f9, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 4
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 05c5535d89b305c4386ab9776b04cc2b, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 5
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 648f7cb8825109743bfad5c4d9447ac1, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 6
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 2875a11470c34f54392feff65aa63b68, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 7
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 1d8f55aab27ac5b4594e03f012fe07ce, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 8
+    weather: 0
+    audioClip: {fileID: 8300000, guid: aff70808ed1173c42ac0140e5f4e492b, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 9
+    weather: 0
+    audioClip: {fileID: 8300000, guid: a347c057111940746bb0ec3596a853b7, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 10
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 3490d716a308c1e4586d06caa6e9be18, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 11
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 4d7a3e5c2cac3c64fb7cec6eb09ac083, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 12
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 215f833087a7af2478f116375f9a2c6e, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 13
+    weather: 0
+    audioClip: {fileID: 8300000, guid: ff7d06a899f7e8648968f3fb0b5f11d0, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 14
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 2b4316537bb8ab346be4da98a77deb6a, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 15
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 5bde4d4781e860c49a426563f11b14d2, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 16
+    weather: 0
+    audioClip: {fileID: 8300000, guid: bae3ee78278bc6840a41e2aa97d7521b, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 17
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 5058af282d1b8f048b6240c0d04068a0, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 18
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 17cafb3562d4e3a43a6f1d612b324961, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 19
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 291a762120dc34c4d80cefbf0f28e971, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 20
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 860153bb00947b049bc1164624e1ad4d, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 21
+    weather: 0
+    audioClip: {fileID: 8300000, guid: 6d23f14e7e92a9046bf93bb30771ae6d, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 22
+    weather: 1
+    audioClip: {fileID: 8300000, guid: 9bf88bf60e265494f92506f3d81c6312, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2
+  - audioName: 23
+    weather: 1
+    audioClip: {fileID: 8300000, guid: 8faf6dd1df649d1478d7ecc0c9c0deb2, type: 3}
+    soundVolume: 1
+    soundPitchMin: 0.8
+    soundPitchMax: 1.2

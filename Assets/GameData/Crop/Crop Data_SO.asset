@@ -1,0 +1,319 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cedfd95b5441544b8a0509ea09a84ec, type: 3}
+  m_Name: Crop Data_SO
+  m_EditorClassIdentifier: 
+  cropItems:
+  - seedItemID: 1007
+    growthDays: 0200000002000000030000000300000004000000
+    growthPrefabs:
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    growthSprite:
+    - {fileID: -1270250029, guid: 95e7e06c6bf4644f3a4bc7b164e261bf, type: 3}
+    - {fileID: 1885931999, guid: 95e7e06c6bf4644f3a4bc7b164e261bf, type: 3}
+    - {fileID: -1817254309, guid: 95e7e06c6bf4644f3a4bc7b164e261bf, type: 3}
+    - {fileID: 816233219, guid: 95e7e06c6bf4644f3a4bc7b164e261bf, type: 3}
+    - {fileID: -173135368, guid: 95e7e06c6bf4644f3a4bc7b164e261bf, type: 3}
+    growthSeasons: 0000000001000000
+    havestToolItemID: ed030000
+    havestCounts: 01000000
+    transferItemID: 0
+    producedItemID: f9030000
+    minAmount: 05000000
+    maxAmount: 0a000000
+    spawnRadius: {x: 0, y: 0}
+    reGrowDays: 4
+    reGrowTimes: 3
+    generateAtPlayer: 1
+    hasAnimation: 0
+    hasParticalEffect: 0
+    particaleEffect: 0
+    effectPos: {x: 0, y: 0, z: 0}
+    soundName: 0
+  - seedItemID: 1008
+    growthDays: 0100000001000000010000000100000002000000
+    growthPrefabs:
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    growthSprite:
+    - {fileID: 1758879028, guid: 2367379c11bac476d8ae816305d1bf35, type: 3}
+    - {fileID: 629908302, guid: 2367379c11bac476d8ae816305d1bf35, type: 3}
+    - {fileID: -2074996742, guid: 2367379c11bac476d8ae816305d1bf35, type: 3}
+    - {fileID: -1775656775, guid: 2367379c11bac476d8ae816305d1bf35, type: 3}
+    - {fileID: 869094605, guid: 2367379c11bac476d8ae816305d1bf35, type: 3}
+    growthSeasons: 000000000100000002000000
+    havestToolItemID: ed030000
+    havestCounts: 01000000
+    transferItemID: 0
+    producedItemID: fa030000
+    minAmount: 02000000
+    maxAmount: 05000000
+    spawnRadius: {x: 0, y: 0}
+    reGrowDays: 2
+    reGrowTimes: 5
+    generateAtPlayer: 1
+    hasAnimation: 0
+    hasParticalEffect: 0
+    particaleEffect: 0
+    effectPos: {x: 0, y: 0, z: 0}
+    soundName: 0
+  - seedItemID: 1009
+    growthDays: 0100000001000000020000000200000003000000
+    growthPrefabs:
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    growthSprite:
+    - {fileID: -2058122700, guid: bd1655396b777431e85369611fc36aed, type: 3}
+    - {fileID: 1098745238, guid: bd1655396b777431e85369611fc36aed, type: 3}
+    - {fileID: -1012976577, guid: bd1655396b777431e85369611fc36aed, type: 3}
+    - {fileID: -1730499155, guid: bd1655396b777431e85369611fc36aed, type: 3}
+    - {fileID: -1080373613, guid: bd1655396b777431e85369611fc36aed, type: 3}
+    growthSeasons: 0000000001000000
+    havestToolItemID: ed030000
+    havestCounts: 01000000
+    transferItemID: 0
+    producedItemID: fb030000
+    minAmount: 01000000
+    maxAmount: 03000000
+    spawnRadius: {x: 0, y: 0}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 1
+    hasAnimation: 0
+    hasParticalEffect: 0
+    particaleEffect: 0
+    effectPos: {x: 0, y: 0, z: 0}
+    soundName: 0
+  - seedItemID: 1027
+    growthDays: 0100000001000000020000000200000003000000
+    growthPrefabs:
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 4147047382762026392, guid: 222f29df22ac9604282d852491b7d9ef, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: 3979be82862ab4b42be8e0b3222694bc, type: 3}
+    - {fileID: 21300000, guid: b344f2cee7ac54d7ab52e493a1bb4ee7, type: 3}
+    - {fileID: 21300000, guid: c54002cd9727a43329d7f75c50778b57, type: 3}
+    - {fileID: 21300000, guid: 4590cd3fefdd74b22ae749a122189ece, type: 3}
+    - {fileID: 21300000, guid: e12c6f18fb50544fea7f5245a9a2aeff, type: 3}
+    growthSeasons: 00000000010000000200000003000000
+    havestToolItemID: e9030000
+    havestCounts: 05000000
+    transferItemID: 1029
+    producedItemID: 0304000004040000
+    minAmount: 0100000002000000
+    maxAmount: 0300000005000000
+    spawnRadius: {x: 4, y: 2}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 1
+    hasParticalEffect: 1
+    particaleEffect: 1
+    effectPos: {x: 0, y: 2.5, z: 0}
+    soundName: 3
+  - seedItemID: 1029
+    growthDays: 00000000
+    growthPrefabs:
+    - {fileID: 1451527610240749799, guid: afa22c970edf57647aad828edd887b20, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: f92caccf9fb8e45bcb3b3b1116dcbf48, type: 3}
+    growthSeasons: 00000000010000000200000003000000
+    havestToolItemID: e9030000
+    havestCounts: 05000000
+    transferItemID: 0
+    producedItemID: 04040000
+    minAmount: 01000000
+    maxAmount: 03000000
+    spawnRadius: {x: 3, y: 1}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 0
+    hasParticalEffect: 0
+    particaleEffect: 0
+    effectPos: {x: 0, y: 0, z: 0}
+    soundName: 3
+  - seedItemID: 1030
+    growthDays: 0200000002000000030000000300000004000000
+    growthPrefabs:
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 8906810053008848881, guid: e147a2b4f855248479a9ed640e7f195e, type: 3}
+    - {fileID: 4147047382762026392, guid: 3e726b8347faebb45baebe433e43aee5, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: 83539708444bc497b8d9f5bba223cc6f, type: 3}
+    - {fileID: 21300000, guid: 309497be57b084f4da5b2c165ddceca7, type: 3}
+    - {fileID: 21300000, guid: 41bef8696d59f440aa1befb8b23dee5e, type: 3}
+    - {fileID: 21300000, guid: 0a4318b810b0f467fab50a11f472c746, type: 3}
+    - {fileID: 21300000, guid: a21492e2d90cf4f038c4b9ae2600c5ff, type: 3}
+    growthSeasons: 00000000010000000200000003000000
+    havestToolItemID: e9030000
+    havestCounts: 05000000
+    transferItemID: 1032
+    producedItemID: 0604000007040000
+    minAmount: 0100000002000000
+    maxAmount: 0300000005000000
+    spawnRadius: {x: 4, y: 2}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 1
+    hasParticalEffect: 1
+    particaleEffect: 2
+    effectPos: {x: 0, y: 2.5, z: 0}
+    soundName: 3
+  - seedItemID: 1032
+    growthDays: 00000000
+    growthPrefabs:
+    - {fileID: 1451527610240749799, guid: 1f9554a3e70fc9d408f6aadbdd7488e4, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: 774ad8d2636c5457e81a95a3e1f2352d, type: 3}
+    growthSeasons: 00000000010000000200000003000000
+    havestToolItemID: e9030000
+    havestCounts: 05000000
+    transferItemID: 0
+    producedItemID: 07040000
+    minAmount: 01000000
+    maxAmount: 03000000
+    spawnRadius: {x: 3, y: 1}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 0
+    hasParticalEffect: 0
+    particaleEffect: 0
+    effectPos: {x: 0, y: 0, z: 0}
+    soundName: 0
+  - seedItemID: 1033
+    growthDays: 00000000
+    growthPrefabs:
+    - {fileID: 3677418762502677584, guid: 40031ce573ff7ca4a93cc2326c7902d3, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: b40fde803efab463bbc950e4d29ee5ce, type: 3}
+    growthSeasons: 00000000010000000200000003000000
+    havestToolItemID: ec030000
+    havestCounts: 05000000
+    transferItemID: 0
+    producedItemID: 0b040000
+    minAmount: 02000000
+    maxAmount: 05000000
+    spawnRadius: {x: 3, y: 1}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 0
+    hasParticalEffect: 1
+    particaleEffect: 3
+    effectPos: {x: 0, y: 1, z: 0}
+    soundName: 0
+  - seedItemID: 1034
+    growthDays: 00000000
+    growthPrefabs:
+    - {fileID: 3677418762502677584, guid: 0a09ecd1e4b315c40be9a97250df9fc7, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: 51532cbb9bf104839b6330f0a739b933, type: 3}
+    growthSeasons: 00000000010000000200000003000000
+    havestToolItemID: ec030000
+    havestCounts: 05000000
+    transferItemID: 0
+    producedItemID: 0b040000
+    minAmount: 04000000
+    maxAmount: 06000000
+    spawnRadius: {x: 4, y: 2}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 0
+    hasParticalEffect: 1
+    particaleEffect: 3
+    effectPos: {x: 0, y: 1.5, z: 0}
+    soundName: 0
+  - seedItemID: 1036
+    growthDays: 00000000
+    growthPrefabs:
+    - {fileID: 3581332735723261528, guid: 32c078171dc37be4f9fbdcf2c576134f, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: 9ae5a331348064d73aa91a952b9e1a41, type: 3}
+    growthSeasons: 000000000100000002000000
+    havestToolItemID: eb030000
+    havestCounts: 01000000
+    transferItemID: 0
+    producedItemID: 
+    minAmount: 
+    maxAmount: 
+    spawnRadius: {x: 0, y: 0}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 0
+    hasParticalEffect: 1
+    particaleEffect: 4
+    effectPos: {x: 0, y: 1, z: 0}
+    soundName: 0
+  - seedItemID: 1037
+    growthDays: 00000000
+    growthPrefabs:
+    - {fileID: 3581332735723261528, guid: 3ca5d39634c30f743947da6ee1478672, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: e6647f7a307d24b65957f4ef34c39562, type: 3}
+    growthSeasons: 000000000100000002000000
+    havestToolItemID: eb030000
+    havestCounts: 01000000
+    transferItemID: 0
+    producedItemID: 
+    minAmount: 
+    maxAmount: 
+    spawnRadius: {x: 0, y: 0}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 0
+    hasParticalEffect: 1
+    particaleEffect: 4
+    effectPos: {x: 0, y: 2, z: 0}
+    soundName: 0
+  - seedItemID: 1038
+    growthDays: 00000000
+    growthPrefabs:
+    - {fileID: 3581332735723261528, guid: 00f60c3edbf8ad84e923feb24c59c6da, type: 3}
+    growthSprite:
+    - {fileID: 21300000, guid: 0c055f09a64a74805ad18c1f0b134fec, type: 3}
+    growthSeasons: 000000000100000002000000
+    havestToolItemID: eb030000
+    havestCounts: 01000000
+    transferItemID: 0
+    producedItemID: 0f040000
+    minAmount: 05000000
+    maxAmount: 0a000000
+    spawnRadius: {x: 2, y: 2}
+    reGrowDays: 0
+    reGrowTimes: 0
+    generateAtPlayer: 0
+    hasAnimation: 0
+    hasParticalEffect: 1
+    particaleEffect: 4
+    effectPos: {x: 0, y: 2.5, z: 0}
+    soundName: 0

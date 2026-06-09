@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81c3e84878ae73d468881bfa19eabeef, type: 3}
+  m_Name: Global Light Data_SO
+  m_EditorClassIdentifier: 
+  lightDataSO:
+  - lightSwitch: 0
+    season: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Strength: 1
+  - lightSwitch: 1
+    season: 0
+    color: {r: 0.101960786, g: 0.14901961, b: 0.44313726, a: 1}
+    Strength: 0.6

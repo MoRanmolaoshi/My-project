@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7ea126baca73b4fabd1d2c13176901, type: 3}
+  m_Name: Old Man Schedule Details_SO
+  m_EditorClassIdentifier: 
+  scheduleList:
+  - day: 0
+    hour: 8
+    minute: 0
+    priorty: 0
+    currentSeason: 0
+    targetScene: Home Scene
+    targetPos: {x: -2, y: -6}
+    clip: {fileID: 7400000, guid: db32c3897ab64466f86a8993b8e48f9e, type: 2}
+    interactive: 1
+    changeColliderSize: 0
+    colliderSizeX: 0
+    colliderSizeY: 0
+  - day: 0
+    hour: 10
+    minute: 0
+    priorty: 0
+    currentSeason: 0
+    targetScene: Frist Scene
+    targetPos: {x: 23, y: -11}
+    clip: {fileID: 7400000, guid: 54d560542c0284c169c56cddc7145ac6, type: 2}
+    interactive: 1
+    changeColliderSize: 0
+    colliderSizeX: 0
+    colliderSizeY: 0

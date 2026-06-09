@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Prefab
+  m_EditorClassIdentifier: 
+  m_GroupName: Prefab
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 3cb47922fe697d84c9a6d55159779b7e
+  m_SerializeEntries:
+  - m_GUID: 08afd7bec85d4b748a08eabc035053e9
+    m_Address: Assets/Prefeb/Tree/Tree_Green.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c7b8e397636e8142be8906baa5f0502
+    m_Address: Assets/Prefeb/Tree/Tree_Yellow.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 120b67b81afa74d4699eb790519fb0e5
+    m_Address: Assets/Prefeb/Item Base.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 222f29df22ac9604282d852491b7d9ef
+    m_Address: Assets/Prefeb/Tree/Tree_1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 501514902c7470c419de4d5096de02c6
+    m_Address: "Assets/Prefeb/Inventor/Slog_Bag \uFF08DSUITotip.prefab"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da42fc4464208ea458543e5a0f4a39ab
+    m_Address: Assets/Prefeb/Inventor/Slog_Bag.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc374f0d6ba276c4abb4ce51fe071406
+    m_Address: Assets/Prefeb/Tree/Tree_Pink.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 574beca7f2421664591c36bee5efd6af, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 20c68c1f46dd8784da8d2479550403bb, type: 2}
+    - {fileID: 11400000, guid: d0f64d9811c559b4ca5b53dae0af63d6, type: 2}
