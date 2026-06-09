@@ -41,8 +41,8 @@ MonoBehaviour:
     itemAmount: 64
   - itemID: 1041
     itemAmount: 64
-  - itemID: 1042
-    itemAmount: 1
+  - itemID: 0
+    itemAmount: 0
   - itemID: 0
     itemAmount: 0
   - itemID: 0

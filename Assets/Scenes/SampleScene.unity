@@ -3625,6 +3625,7 @@ GameObject:
   m_Component:
   - component: {fileID: 342157820}
   - component: {fileID: 342157821}
+  - component: {fileID: 342157822}
   m_Layer: 0
   m_Name: Weather Manager
   m_TagString: Untagged
@@ -3669,6 +3670,19 @@ MonoBehaviour:
   - Home Scene
   currentRainSeason: 0
   currentSnowSeason: 0
+--- !u!114 &342157822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 342157819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c6f72e220310d746846a6772bfed9a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  guid: 
 --- !u!1 &343171997
 GameObject:
   m_ObjectHideFlags: 0
@@ -6514,7 +6528,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 11.266666
+  orthographic size: 10.8
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -16355,7 +16369,6 @@ MonoBehaviour:
   dialogueList:
   - {fileID: 11400000, guid: 2d5573a0197006942a9812842fb5802f, type: 2}
   - {fileID: 11400000, guid: 0325020cd04f2904a9dad6c77f48ecde, type: 2}
-  - {fileID: 11400000, guid: 53a31e99b4591cb448c6df09ceb078db, type: 2}
   - {fileID: 11400000, guid: 42411fd5e4d93604bbbb297d77a54c06, type: 2}
   - {fileID: 11400000, guid: 95bf3af094936924e9ec3df5c4f016ca, type: 2}
   onFinishEvent:

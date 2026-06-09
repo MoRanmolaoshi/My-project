@@ -30,7 +30,7 @@ namespace Mor.dialogue
             ui_Sign = transform.GetChild(1).gameObject;
             inputSystem = new InputSystem();
             inputSystem.Enable();
-            InputDialogueData(dialogueList);
+            //InputDialogueData(dialogueList);
         }
         private void OnEnable()
         {

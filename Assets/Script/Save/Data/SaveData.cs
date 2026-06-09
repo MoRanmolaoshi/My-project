@@ -30,7 +30,15 @@ namespace Mor.Save
         public int animationInstanceID;
         //TimeLine播放情况
         public bool TimeLineIsDone;
-
+        //天气数据
+        public bool isRaining;
+        public bool isSnowing;
+        public float rainProbability;
+        public float snowProbability;
+        public int lastRainDay;
+        public int lastSnowDay;
+        public int currentRainSeason;
+        public int currentSnowSeason;
     }
 }
 

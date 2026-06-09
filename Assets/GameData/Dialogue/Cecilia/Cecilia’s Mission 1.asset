@@ -18,7 +18,7 @@ MonoBehaviour:
     charecterName: "\u585E\u897F\u8389\u4E9A"
     dialogueInformation: "\u6211\u5728\u4E0A\u65B9\u7684\u96C6\u5E02\u6709\u4E00\u4E2A\u5C0F\u644A\u4F4D\uFF0C\u6709\u7A7A\u8BB0\u5F97\u8FC7\u6765\u770B\u770B\u54E6"
     onLeft: 1
-    hasToPause: 0
+    hasToPause: 1
     isDone: 0
     requiredMission: {fileID: 0}
     requiredMissionState: 0
@@ -31,7 +31,7 @@ MonoBehaviour:
     dialogueInformation: "\u6B38\uFF0C\u4F60\u5DF2\u7ECF\u53BB\u8FC7\u4E86\u5417"
     onLeft: 1
     hasToPause: 1
-    isDone: 0
+    isDone: 1
     requiredMission: {fileID: 11400000, guid: db14cf211d74ff64e88bfbb107b8c311, type: 2}
     requiredMissionState: 0
     onlyOnce: 1
@@ -39,4 +39,4 @@ MonoBehaviour:
     nextSOAfterPlayer: {fileID: 11400000, guid: 53a31e99b4591cb448c6df09ceb078db, type: 2}
   canShop: 0
   isOver: 0
-  onlyOnce: 1
+  onlyOnce: 0

@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Gril
   m_EditorClassIdentifier: 
   scheduleList:
-  - targetScene: Frist Scene
+  - targetScene: Home Scene
     hour: 7
-    minute: 2
+    minute: 30
     day: 0
     priority: 0
     season: 0

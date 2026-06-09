@@ -1,10 +1,12 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Mor.Save;
+using Unity.VisualScripting;
 using UnityEngine;
 namespace  Mor.Weather
 {
-    public class WeatherManager : Singleton<WeatherManager>
+    public class WeatherManager : Singleton<WeatherManager>,ISavable
     {
         public GameObject Rain;
         public GameObject Snow;
@@ -26,6 +28,10 @@ namespace  Mor.Weather
         public Season currentRainSeason;
         public Season currentSnowSeason;
         private bool hideWeatherEffects;
+        private bool _weatherRestoredFromSave;
+
+        public string Guid => GetComponent<DataGuid>().guid;
+
         private void OnEnable()
         {
             EventHandel.AfterSceneLoad += AfterSceneLoad;
@@ -37,6 +43,11 @@ namespace  Mor.Weather
             EventHandel.AfterSceneLoad -= AfterSceneLoad;
             EventHandel.HDMYSInformation -= GetGameDataInforimation;
             EventHandel.SceneChange -= SceneChange;
+        }
+        private void Start()
+        {
+            ISavable iSavable = this;
+            iSavable.RegistSavable();
         }
         private void Update()
         {
@@ -158,36 +169,54 @@ namespace  Mor.Weather
                     return;
                 }
             }
-            else 
+            else
             {
-                MakeSureTodayWeather(day,season);
-                float rainRandomValue = (float)(UnityEngine.Random.Range(2,11) * 0.1);
-                float snowRandomValue = (float)(UnityEngine.Random.Range(3,11) * 0.1);
-                if(rainProbability >= rainRandomValue && season != Season.冬季)
+                // 如果刚从存档恢复天气数据，跳过随机计算，避免天气突变
+                if(_weatherRestoredFromSave)
                 {
-                    Raining = true;
-                    rainProbability = 0.2f;
-                    currentRainSeason = season;
-                    EventHandel.CallChangeLightByWeather(currentRainSeason,LightSwitch.rain);
+                    _weatherRestoredFromSave = false;
+                    // 根据恢复的天气触发灯光和音效
+                    if(Raining)
+                    {
+                        EventHandel.CallChangeLightByWeather(currentRainSeason,LightSwitch.rain);
+                    }
+                    else if(Snowing)
+                    {
+                        EventHandel.CallChangeLightByWeather(currentSnowSeason,LightSwitch.snow);
+                    }
                     EventHandel.CallChangeAudioByWeather(GetWeather());
                 }
                 else
                 {
-                    Raining = false;
-                }
-                if(snowProbability >= snowRandomValue && season == Season.冬季)
-                {
-                    Snowing = true;
-                    snowProbability = 0.3f;
-                    currentSnowSeason = season;
-                    EventHandel.CallChangeLightByWeather(currentSnowSeason,LightSwitch.snow);
+                    MakeSureTodayWeather(day,season);
+                    float rainRandomValue = (float)(UnityEngine.Random.Range(2,11) * 0.1);
+                    float snowRandomValue = (float)(UnityEngine.Random.Range(3,11) * 0.1);
+                    if(rainProbability >= rainRandomValue && season != Season.冬季)
+                    {
+                        Raining = true;
+                        rainProbability = 0.2f;
+                        currentRainSeason = season;
+                        EventHandel.CallChangeLightByWeather(currentRainSeason,LightSwitch.rain);
+                        EventHandel.CallChangeAudioByWeather(GetWeather());
+                    }
+                    else
+                    {
+                        Raining = false;
+                    }
+                    if(snowProbability >= snowRandomValue && season == Season.冬季)
+                    {
+                        Snowing = true;
+                        snowProbability = 0.3f;
+                        currentSnowSeason = season;
+                        EventHandel.CallChangeLightByWeather(currentSnowSeason,LightSwitch.snow);
+                        EventHandel.CallChangeAudioByWeather(GetWeather());
+                    }
+                    else
+                    {
+                        Snowing = false;
+                    }
                     EventHandel.CallChangeAudioByWeather(GetWeather());
                 }
-                else
-                {
-                    Snowing = false;
-                }
-                EventHandel.CallChangeAudioByWeather(GetWeather());
             }
             Rain.gameObject.SetActive(Raining && !hideWeatherEffects);
             Snow.gameObject.SetActive(Snowing && !hideWeatherEffects);
@@ -226,6 +255,33 @@ namespace  Mor.Weather
             }
             else
                 return Weathers.sun;
+        }
+
+        public SaveData GenerateSaveData()
+        {
+            SaveData saveData = new SaveData();
+            saveData.isRaining = this.Raining;
+            saveData.isSnowing = this.Snowing;
+            saveData.rainProbability = this.rainProbability;
+            saveData.snowProbability = this.snowProbability;
+            saveData.lastRainDay = this.lastRainDay;
+            saveData.lastSnowDay = this.lastSnowDay;
+            saveData.currentRainSeason = (int)this.currentRainSeason;
+            saveData.currentSnowSeason = (int)this.currentSnowSeason;
+            return saveData;
+        }
+
+        public void RestorData(SaveData saveData)
+        {
+            Raining = saveData.isRaining;
+            Snowing = saveData.isSnowing;
+            rainProbability = saveData.rainProbability;
+            snowProbability = saveData.snowProbability;
+            lastRainDay = saveData.lastRainDay;
+            lastSnowDay = saveData.lastSnowDay;
+            currentRainSeason = (Season)saveData.currentRainSeason;
+            currentSnowSeason = (Season)saveData.currentSnowSeason;
+            _weatherRestoredFromSave = true;
         }
     }
 }

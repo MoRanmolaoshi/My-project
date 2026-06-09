@@ -31,7 +31,7 @@ MonoBehaviour:
     dialogueInformation: "\u6211\u7684\u644A\u4F4D\u662F\u4E0D\u662F\u5F88\u597D\u770B\uFF0C\u4E0B\u6B21\u8BB0\u5F97\u6765\u6211\u8FD9\u91CC\u4E70\u4E1C\u897F\uFF0C\u7ED9\u4F60\u6253\u6298\u54E6"
     onLeft: 1
     hasToPause: 1
-    isDone: 1
+    isDone: 0
     requiredMission: {fileID: 11400000, guid: db14cf211d74ff64e88bfbb107b8c311, type: 2}
     requiredMissionState: 0
     onlyOnce: 1
